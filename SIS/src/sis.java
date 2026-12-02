@@ -4,6 +4,7 @@ public class sis
 	public static void main(String[] args) 
 
 	{
+		System.out.println("Test GPA: " + GPACalculator.calculateGPA("A", "B+", "A-"));
 		mainMenu();
 	
 	}
